@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the working paper."
+title: "Do Trade Agreements Diversify Trade with Resource-Rich Partners? Evidence from Korea's Free Trade Agreements"
+type: software
+authors:
+  - family-names: Akkad
+    given-names: Mohamad
+repository-code: "https://github.com/akkadmohamad/korea-fta-diversification"
+url: "https://www.researchgate.net/publication/418525339_Do_Trade_Agreements_Diversify_Trade_with_Resource-Rich_Partners"
+license: MIT
+date-released: 2026-12-05
